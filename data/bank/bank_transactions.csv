@@ -1,0 +1,8 @@
+transaction_id,account_number,amount,currency,type,status,date
+TXN001,0123456789,150000,NGN,credit,successful,2026-04-20
+TXN002,0123456789,50000,NGN,debit,successful,2026-04-20
+TXN003,9876543210,250000,NGN,credit,successful,2026-04-21
+TXN004,1111222233,100000,NGN,credit,pending,2026-04-21
+TXN005,0123456789,75000,NGN,debit,successful,2026-04-22
+TXN006,5555666677,300000,NGN,credit,successful,2026-04-22
+TXN007,9876543210,120000,NGN,debit,failed,2026-04-23

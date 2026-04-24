@@ -1,0 +1,8 @@
+nibss_ref,transaction_id,amount,status,settlement_bank,date
+NIBSS001,TXN001,150000,settled,GTBank,2026-04-20
+NIBSS002,TXN002,50000,settled,Access Bank,2026-04-20
+NIBSS003,TXN003,250000,settled,Zenith Bank,2026-04-21
+NIBSS004,TXN004,100000,pending,UBA,2026-04-21
+NIBSS005,TXN005,75000,settled,First Bank,2026-04-22
+NIBSS006,TXN008,200000,missing,GTBank,2026-04-22
+NIBSS007,TXN009,120000,settled,Access Bank,2026-04-23
